@@ -1,0 +1,58 @@
+# Node modules (if using Node.js)
+node_modules/
+
+# Dependency directories
+bower_components/
+
+# Build output
+dist/
+build/
+out/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code settings
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Compiled source #
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# IDE files
+*.sublime-workspace
+*.sublime-project
+
+# Mac system files
+.AppleDouble
+.LSOverride
+
+# Windows image file caches
+ehthumbs.db
+
+# Images and uploads (uncomment if you want to ignore user uploads)
+# assests/imgs/uploads/
+
+# Ignore video files (optional)
+# assests/video/
+
+# Ignore

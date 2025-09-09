@@ -1,0 +1,245 @@
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #e0f7fa 0%, #f8bbd0 100%);
+  color: #222;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+.header-bg {
+  background: linear-gradient(90deg, #00bcd4 60%, #8ecae6 100%);
+  padding: 2rem 1rem 1.5rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+
+#image {
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12);
+  margin-bottom: 1rem;
+}
+
+#logo {
+  text-shadow: 2px 4px 8px #0008;
+  color: #fff;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+}
+
+.header-bg a {
+  display: inline-block;
+  margin: 0 1.2rem;
+  padding: 0.5rem 1.2rem;
+  color: #fff;
+  background: #00bcd4;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+.header-bg a:hover {
+  background: #fff;
+  color: #00bcd4;
+  box-shadow: 0 2px 8px #00bcd455;
+}
+
+hr {
+  border: none;
+  border-top: 2px solid #b2ebf2;
+  margin: 1.5rem 0;
+}
+
+.shop-hours-bg {
+  display: block;
+  background: #00bcd4;
+  color: #fff;
+  font-weight: bold;
+  padding: 0.5rem 0;
+  border-radius: 12px 12px 0 0;
+  text-align: center;
+  font-size: 1.1rem;
+  margin-bottom: -8px;
+}
+
+table {
+  width: 90%;
+  margin: 2rem auto;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px #00bcd422;
+}
+
+.table-header-bg th {
+  background: #00bcd4;
+  color: #fff;
+  padding: 0.8rem;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+
+.table-row-bg td {
+  padding: 0.7rem;
+  background: #e0f7fa;
+  color: #222;
+  font-size: 1rem;
+}
+
+.table-row-bg td:first-child,
+.table-header-bg th:first-child {
+  border-top-left-radius: 12px;
+}
+.table-row-bg td:last-child,
+.table-header-bg th:last-child {
+  border-top-right-radius: 12px;
+}
+
+form {
+  background: #fff;
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem 2rem 1.5rem 2rem;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px #00bcd422;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+form label {
+  font-weight: 500;
+  color: #00bcd4;
+  margin-bottom: 0.2rem;
+}
+
+form input[type="text"],
+form input[type="username"],
+form input[type="password"],
+form input[type="email"],
+form input[type="date"],
+form input[type="number"],
+form textarea,
+form select {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1.5px solid #b2ebf2;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  transition: border 0.2s;
+  background: #f1fafd;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+  border-color: #00bcd4;
+  outline: none;
+}
+
+form input[type="radio"],
+form input[type="checkbox"] {
+  width: auto;
+  margin-right: 0.4rem;
+}
+
+form input[type="submit"],
+form input[type="reset"] {
+  background: #00bcd4;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+
+form input[type="submit"]:hover,
+form input[type="reset"]:hover {
+  background: #0097a7;
+}
+
+form textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+
+ul#fruits {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 2rem 0;
+  padding: 0;
+}
+
+ul#fruits li {
+  background: #00bcd4;
+  color: #fff;
+  padding: 0.7rem 1.2rem;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px #00bcd422;
+  transition: background 0.2s;
+}
+
+ul#fruits li:hover {
+  background: #0097a7;
+}
+
+footer.footer-bg {
+  background: linear-gradient(90deg, #00bcd4 60%, #8ecae6 100%);
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem 1rem 1rem 1rem;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  margin-top: 2rem;
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+}
+
+footer a {
+  color: #fff;
+  text-decoration: underline;
+  transition: color 0.2s;
+}
+footer a:hover {
+  color: #222;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .header-bg, footer.footer-bg {
+    border-radius: 0;
+    padding: 1rem 0.5rem;
+  }
+  table {
+    width: 100%;
+    font-size: 0.95rem;
+  }
+  form {
+    padding: 1rem;
+  }
+  ul#fruits {
+    flex-direction: column;
+    gap: 0.7rem;
+    align-items: center;
+  }
+  #logo {
+    font-size: 1.8rem;
+  }
+}

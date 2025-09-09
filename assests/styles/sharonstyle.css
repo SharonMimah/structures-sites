@@ -1,0 +1,39 @@
+header {
+  background-color: rgb(17, 126, 126);
+  text-align: center;
+  padding: 20px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.navbar {
+  background-color: rgb(163, 163, 224);
+  padding: 20px;
+  height: 50px;
+}
+aside {
+  width: 20%;
+  float: left;
+  padding: 10px;
+}
+section {
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+article {
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+
+footer {
+  background-color: aqua;
+  text-align: center;
+  padding: 20px;
+  display: block;
+  clear: both;
+}

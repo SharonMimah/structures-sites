@@ -1,0 +1,6 @@
+/* ...existing code... */
+#logo {
+    text-shadow: 6px 5px 5px #000; /* x-offset, y-offset, blur, color */
+    color: aqua;
+}
+/* ...existing code... */
